@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1b1025">
+  <title>Happy Anniversary | With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="sparkle-field" aria-hidden="true"></div>
+
+  <main class="page">
+    <nav class="topline">
+      <span class="tiny-heart">♥</span>
+      <span>A CELEBRATION OF LOVE</span>
+      <span class="tiny-heart">♥</span>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow reveal">A beautiful journey, written together</p>
+      <div class="angel-mark reveal" aria-hidden="true">
+        <span class="wing wing-left">⌁</span>
+        <span class="angel-heart">♥</span>
+        <span class="wing wing-right">⌁</span>
+      </div>
+      <h1 class="reveal">Happy <em>Anniversary</em></h1>
+      <p class="names reveal">Bhaiya <span class="ampersand">&</span> Bhabhiji</p>
+      <div class="gold-line reveal"><span>✦</span></div>
+      <p class="intro reveal">Two hearts. One beautiful story. A lifetime of little moments<br class="desktop-only"> that become the greatest memories.</p>
+
+      <div class="photo-frame reveal">
+        <!-- Replace couple.jpg with your couple photo file name -->
+        <img src="couple.png" alt="A special memory of the lovely couple"
+             onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');">
+        <div class="photo-fallback">
+          <span class="fallback-heart">♡</span>
+          <span>Add your favourite couple photo</span>
+          <small>Your uploaded photo is already included</small>
+        </div>
+        <span class="frame-corner corner-tl"></span>
+        <span class="frame-corner corner-br"></span>
+      </div>
+
+      <p class="wish reveal">May your love keep growing, your laughter never fade,<br class="desktop-only"> and every new chapter be more beautiful than the last.</p>
+      <button class="surprise-button reveal" id="surpriseBtn">
+        <span>Open your little surprise</span><b>✧</b>
+      </button>
+    </section>
+
+    <section class="message-card" id="messageCard" aria-hidden="true">
+      <div class="card-glow"></div>
+      <span class="card-heart">♡</span>
+      <p class="card-kicker">A WISH FROM THE HEART</p>
+      <h2>Forever looks beautiful<br>on the two of you.</h2>
+      <p>Wishing you both endless love, peace, smiles and togetherness. May you always be each other's safest place and biggest happiness.</p>
+      <div class="signature">With lots of love <span>♥</span></div>
+    </section>
+
+    <footer>
+      <div class="footer-line"></div>
+      <p>Made with <span>♥</span> for a love that inspires</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status">A little love is floating your way ♥</div>
+  <script src="script.js"></script>
+</body>
+</html>
